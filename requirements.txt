@@ -1,0 +1,7 @@
+# Testing
+pytest
+python-dotenv
+
+# Browser Automation
+selenium
+webdriver-manager
